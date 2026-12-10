@@ -1,0 +1,93 @@
+CustomerID,CustomerName,Country,Recency,Frequency,OrderLineCount,TotalItems,Monetary,AvgOrderValue,R_Score,F_Score,M_Score,RFM_Score,RFM_Total,Customer_Segment
+17850,Euro Shopping Channel,Spain,1,125,425,14356,54784.65,438.28,4,5,5,455,14,Best Customers
+13047,Mini Gifts Distributors Ltd.,USA,1,92,311,10423,38308.89,416.4,5,5,5,555,15,Best Customers
+15311,Souveniers And Things Co.,Australia,1,49,172,3165,12207.19,249.13,4,5,5,455,14,Best Customers
+13408,Collectable Mini Designs Co.,USA,241,37,138,2829,11542.35,311.96,1,5,5,155,11,Slipping away but spends good
+14911,Celtic Gift Gallery,EIRE,241,40,144,3074,11498.11,287.45,1,5,5,155,11,Slipping away but spends good
+14045,"Blauer See Auto, Co.",Germany,241,35,140,2902,10999.38,314.27,1,5,5,155,11,Slipping away but spends good
+15291,"Dragon Souveniers, Ltd.",Singapore,1,48,161,2851,10401.19,216.69,4,5,5,455,14,Best Customers
+13747,Boards & Toys Co.,USA,241,38,131,2830,10304.64,271.17,1,5,5,155,11,Slipping away but spends good
+17511,Danish Wholesale Imports,Denmark,1,41,147,2721,10263.74,250.34,4,5,5,455,14,Best Customers
+12583,"Australian Collectors, Co.",Australia,1,42,148,2830,10257.57,244.23,5,5,5,555,15,Best Customers
+14688,Diecast Classics Inc.,USA,1,42,146,2529,10138.03,241.38,4,5,5,455,14,Best Customers
+13748,Muscle Machine Inc,USA,1,40,136,2569,10004.28,250.11,5,5,5,555,15,Best Customers
+16928,Baane Mini Imports,Norway,241,35,119,2420,9641.07,275.46,1,5,5,155,11,Slipping away but spends good
+17548,Save-a-lot Markets,USA,1,37,136,2489,9526.86,257.48,4,5,5,455,14,Best Customers
+16250,Land of Toys Inc.,USA,1,45,151,2607,9482.92,210.73,4,5,5,455,14,Best Customers
+12472,Bavarian Collectables Imports,Germany,241,31,106,2245,9124.18,294.33,1,4,5,145,10,Slipping away but spends good
+13694,Norwegian Gift & Toy,Norway,241,38,132,2458,8979.61,236.31,1,5,5,155,11,Slipping away but spends good
+15513,Lyon Souveniers,France,240,31,116,2380,8915.31,287.59,1,4,5,145,10,Slipping away but spends good
+14729,Marseille Autos,France,240,34,117,2283,8727.09,256.68,2,4,5,245,11,Slipping away but spends good
+17809,Petit Auto,Belgium,1,35,127,2256,8644.01,246.97,4,5,4,454,13,Best Customers
+17897,"Stylish Desk Decors, Co.",UK,241,36,123,2268,8570.88,238.08,1,5,4,154,10,Slipping away but spends good
+17920,Classic Legends Inc.,USA,241,33,120,2421,8411.09,254.88,1,4,4,144,9,Slipping away but spends good
+12431,Reims Collectables,France,1,33,109,2016,8161.62,247.32,5,4,4,544,13,Best Customers
+17420,Technik Stores Inc.,USA,1,32,99,1858,8104.15,253.25,4,4,4,444,12,Best Customers
+15100,La Rochelle Gifts,France,1,36,122,2079,7631.19,211.98,4,5,4,454,13,Best Customers
+13705,Super Scale Inc.,USA,241,27,101,1948,7500.4,277.79,1,3,4,134,8,Slipping away but spends good
+17760,FunGiftIdeas.com,USA,241,27,97,1967,7260.78,268.92,1,3,4,134,8,Slipping away but spends good
+16098,L'ordine Souveniers,Italy,1,28,106,1939,7101.25,253.62,4,4,4,444,12,Best Customers
+13767,Alpha Cognac,France,241,29,94,1799,7081.44,244.19,1,4,4,144,9,Slipping away but spends good
+14527,Salzburg Collectables,Austria,1,28,91,1695,6941.15,247.9,4,4,4,444,12,Best Customers
+16029,Handcrafted Gifts Co.,UK,1,32,109,1947,6784.15,212.0,4,4,4,444,12,Best Customers
+14849,"Corrida Auto Replicas, Ltd",Spain,241,22,88,1763,6748.49,306.75,1,3,4,134,8,Slipping away but spends good
+13468,Vitachrome Inc.,USA,241,26,94,1972,6744.32,259.4,1,3,4,134,8,Slipping away but spends good
+18074,"Australian Collectables, Ltd",Australia,1,26,96,1807,6623.86,254.76,4,3,4,434,11,Good Customers
+15983,"Tokyo Collectables, Ltd",Japan,241,26,90,1764,6156.17,236.78,1,3,4,134,8,Slipping away but spends good
+13758,Heidi's Gift Shop,Germany,241,27,81,1665,5705.5,211.31,1,3,4,134,8,Slipping away but spends good
+17968,Rovelli Gifts,Italy,241,24,72,1482,5145.35,214.39,1,3,4,134,8,Slipping away but spends good
+12791,Auto Canal+ Petit,France,241,22,69,1368,4780.28,217.29,1,3,3,133,7,Slipping away but spends good
+12931,Nordic Design Hub,Sweden,21,32,114,661,2569.88,80.31,3,4,3,343,10,Regular but spend less
+12348,Suomi Souvenirs Oy,Finland,21,32,110,659,2550.83,79.71,4,4,3,443,11,Regular but spend less
+14646,Royal Dutch Collectables,Netherlands,21,32,114,676,2348.96,73.4,3,4,3,343,10,Regular but spend less
+12352,Kristiansand Traders,Norway,21,27,98,574,2323.61,86.06,3,3,3,333,9,Regular but spend less
+12367,Copenhagen Harbour Toys,Denmark,1,14,55,521,2264.78,161.77,5,2,3,523,10,Good Customers
+17381,Edinburgh Souvenirs,UK,21,27,99,605,2245.17,83.15,3,3,3,333,9,Regular but spend less
+16422,Bristol Harbour Shop,UK,21,23,81,498,2175.75,94.6,3,3,3,333,9,Regular but spend less
+15061,Midlands Retail Group,UK,21,33,105,579,2131.64,64.6,3,4,3,343,10,Regular but spend less
+12353,Bahrain Pearl Gifts,Bahrain,21,28,95,572,2114.43,75.52,3,4,3,343,10,Regular but spend less
+12373,Linz Danube Traders,Austria,1,19,67,589,2112.99,111.21,5,2,3,523,10,Good Customers
+15769,Cambridge Curios,UK,21,25,88,515,2029.53,81.18,3,3,3,333,9,Regular but spend less
+13798,Oxford Heritage Gifts,UK,21,24,86,555,1972.71,82.2,3,3,3,333,9,Regular but spend less
+12347,Icelandic Ice Toys,Iceland,21,28,92,523,1960.34,70.01,4,4,3,443,11,Regular but spend less
+14156,Emerald Isle Traders,EIRE,21,24,87,489,1952.45,81.35,3,3,3,333,9,Regular but spend less
+12359,Nicosia Harbour Curios,Cyprus,1,15,52,486,1949.38,129.96,5,2,3,523,10,Good Customers
+17450,London Boutique Ltd,UK,21,28,93,503,1896.54,67.73,3,4,3,343,10,Regular but spend less
+12364,Brussels Grand Place Co.,Belgium,1,17,56,463,1836.87,108.05,5,2,3,523,10,Good Customers
+12349,Bella Italia Gifts,Italy,21,23,87,485,1767.09,76.83,3,3,2,332,8,Regular but spend less
+12350,Oslo Miniature Co.,Norway,21,29,95,514,1766.83,60.93,3,4,2,342,9,Regular but spend less
+14298,Cardiff Keepsakes,UK,21,26,85,484,1752.64,67.41,3,3,2,332,8,Regular but spend less
+15358,Manchester Craft Co.,UK,21,24,74,433,1646.0,68.58,3,3,2,332,8,Regular but spend less
+12361,Antwerp Diamond Gifts,Belgium,1,15,51,378,1625.52,108.37,5,2,2,522,9,Good Customers
+12356,Lisbon Tiles & Gifts,Portugal,5,17,57,463,1479.95,87.06,4,2,2,422,8,Good Customers
+12372,Aarhus Nordic Gifts,Denmark,1,14,49,406,1469.54,104.97,5,2,2,522,9,Good Customers
+12362,Bruges Lace & Miniatures,Belgium,1,14,49,398,1387.9,99.14,5,2,2,522,9,Good Customers
+13089,Thames Valley Gifts,UK,21,21,70,387,1373.03,65.38,3,2,2,322,7,Lost or New Customers
+12354,Madrid Plaza Souvenirs,Spain,21,17,59,382,1363.66,80.22,3,2,2,322,7,Lost or New Customers
+12357,Zurich Alpine Collectables,Switzerland,1,12,37,328,1354.55,112.88,5,2,2,522,9,Good Customers
+12346,Abbey Gifts & Crafts,UK,21,18,54,319,1316.27,73.13,4,2,2,422,8,Good Customers
+12371,Geneva Lake Collectables,Switzerland,1,9,34,299,1277.48,141.94,5,1,2,512,8,Good Customers
+12360,Graz Heritage Toys,Austria,1,13,41,336,1247.25,95.94,5,2,2,522,9,Good Customers
+12370,Paphos Antiquities Ltd,Cyprus,1,9,34,282,1236.75,137.42,5,1,2,512,8,Good Customers
+12395,Leuven University Gifts,Belgium,181,12,43,320,1154.93,96.24,2,2,2,222,6,Lost or New Customers
+12355,Manama Craft House,Bahrain,1,11,38,293,1116.45,101.5,5,2,2,522,9,Good Customers
+12390,Namur Valley Souvenirs,Belgium,181,11,41,276,1086.71,98.79,2,2,2,222,6,Lost or New Customers
+12363,Ghent Canal Souvenirs,Belgium,1,9,31,256,1078.73,119.86,5,1,1,511,7,Good Customers
+12358,Vienna Waltz Gifts,Austria,1,9,34,281,1072.34,119.15,5,1,1,511,7,Good Customers
+12397,Mechelen Bell Curios,Belgium,181,9,35,239,1046.33,116.26,2,1,1,211,4,Lost or New Customers
+12377,Basel Rhine Miniatures,Switzerland,181,14,45,326,973.01,69.5,2,2,1,221,5,Lost or New Customers
+12378,Bern Old Town Gifts,Switzerland,181,9,34,246,966.71,107.41,2,1,1,211,4,Lost or New Customers
+12398,Lausanne Olympic Gifts,Switzerland,181,10,40,248,922.41,92.24,2,2,1,221,5,Lost or New Customers
+12391,Larnaca Sun Keepsakes,Cyprus,181,10,34,243,893.62,89.36,2,1,1,211,4,Lost or New Customers
+12381,Vitoria Basque Gifts,Spain,181,7,30,224,855.52,122.22,2,1,1,211,4,Lost or New Customers
+12386,Sydney Harbour Miniatures,Australia,181,9,34,219,839.04,93.23,2,1,1,211,4,Lost or New Customers
+12394,Odense Fairy Tale Toys,Denmark,181,5,19,151,708.86,141.77,2,1,1,211,4,Lost or New Customers
+12384,Valencia Orange Traders,Spain,181,8,28,165,672.3,84.04,2,1,1,211,4,Lost or New Customers
+12388,Melbourne Laneway Gifts,Australia,181,8,27,168,670.22,83.78,2,1,1,211,4,Lost or New Customers
+12375,Helsinki Baltic Crafts,Finland,181,8,28,185,658.02,82.25,2,1,1,211,4,Lost or New Customers
+12374,Salzburg Mozart Keepsakes,Austria,181,5,20,131,513.84,102.77,3,1,1,311,5,Lost or New Customers
+12365,Limassol Coastal Gifts,Cyprus,1,8,18,152,482.03,60.25,5,1,1,511,7,Good Customers
+12379,Liege Ardennes Curios,Belgium,181,4,14,106,408.49,102.12,2,1,1,211,4,Lost or New Customers
+12380,Charleroi Collectables,Belgium,181,4,14,77,324.15,81.04,2,1,1,211,4,Lost or New Customers
+12393,Perth Swan Collectables,Australia,181,4,12,73,295.58,73.9,2,1,1,211,4,Lost or New Customers
+12383,Seville Flamenco Crafts,Spain,181,4,15,99,276.66,69.17,2,1,1,211,4,Lost or New Customers
